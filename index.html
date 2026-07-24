@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pattern Lab — Generative Surface Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <p class="eyebrow">GENERATIVE SURFACE STUDIO</p>
+        <h1>Pattern<br />Lab</h1>
+        <p class="intro">
+          Crea patrones modulares para moda, producto y superficies.
+        </p>
+      </div>
+
+      <div class="controls">
+        <label>
+          Shape
+          <select id="shape">
+            <option value="circle">Circle</option>
+            <option value="diamond">Diamond</option>
+            <option value="line">Line</option>
+            <option value="petal">Petal</option>
+          </select>
+        </label>
+
+        <label>
+          Grid
+          <select id="grid">
+            <option value="regular">Regular</option>
+            <option value="offset">Offset</option>
+            <option value="diagonal">Diagonal</option>
+          </select>
+        </label>
+
+        <label>
+          Scale
+          <input id="scale" type="range" min="8" max="80" value="32" />
+        </label>
+
+        <label>
+          Spacing
+          <input id="spacing" type="range" min="24" max="120" value="64" />
+        </label>
+
+        <label>
+          Rotation
+          <input id="rotation" type="range" min="0" max="180" value="0" />
+        </label>
+
+        <label>
+          Randomness
+          <input id="randomness" type="range" min="0" max="40" value="4" />
+        </label>
+
+        <div class="color-row">
+          <label>
+            Ink
+            <input id="ink" type="color" value="#111111" />
+          </label>
+          <label>
+            Ground
+            <input id="ground" type="color" value="#efe7da" />
+          </label>
+        </div>
+
+        <div class="button-grid">
+          <button id="generate">Generate</button>
+          <button id="randomize" class="secondary">Randomize</button>
+          <button id="download" class="secondary wide">Download PNG</button>
+        </div>
+      </div>
+    </aside>
+
+    <section class="stage">
+      <div class="stage-meta">
+        <span>LIVE TILE</span>
+        <span id="status">01 / PROCEDURAL</span>
+      </div>
+
+      <div class="canvas-frame">
+        <canvas id="patternCanvas" width="1200" height="1200"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
